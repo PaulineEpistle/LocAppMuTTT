@@ -36,11 +36,11 @@
     <!-- %1$s = name of a person, %2$s = destination city. -->
     <string name="trip_added_by">%1$s ha afegit %2$s a aquest viatge</string>
     <string name="trip_reminder">No t\'oblidis del passaport!</string>
-    <string name="trip_baggage">Consulta les normes d'equipatge de l\'aerolínia abans de fer la maleta.</string>
+    <string name="trip_baggage">Consulta les normes d\'equipatge de l\'aerolínia abans de fer la maleta.</string>
     <string name="trip_food">Menjar i beguda</string>
     <string name="trip_where_to_stay">On allotjar-se</string>
     <string name="trip_book">Reserva</string>
-    <string name="trip_booked">Sol·licitud enviada a l'hotel.</string>
+    <string name="trip_booked">Sol·licitud enviada a l\'hotel.</string>
     <string name="trip_what_to_see">Què visitar</string>
     <string name="status_open">Obert</string>
     <string name="trip_delete">Esborrar el viatge</string>
