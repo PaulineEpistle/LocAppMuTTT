@@ -19,10 +19,10 @@
     <string name="coming_soon">En breve</string>
 
     <!-- Trip type, shown on each trip card. -->
-    <string name="trip_type_city">Ciudad</string>
-    <string name="trip_type_beach">Playa</string>
-    <string name="trip_type_mountain">Montaña</string>
-    <string name="trip_word">viaje</string>
+    <string name="trip_type_city">a la ciudad</string>
+    <string name="trip_type_beach">a la playa</string>
+    <string name="trip_type_mountain">a la montaña</string>
+	<string name="trip_word">Viaje</string>
 
     <!-- Countdown on each trip card. %d = number of days. -->
     <plurals name="days_left">
@@ -55,7 +55,7 @@
 
     <!-- ===================== Settings screen ===================== -->
     <string name="settings_title">Ajustes</string>
-    <string name="settings_backup">Copia de seguridad de fotos mediante datos móviles</string>
+    <string name="settings_backup">Guardar copia de fotos mediante datos móviles</string>
     <string name="settings_units">Unidades de distancia</string>
     <string-array name="units">
         <item>Kilómetros</item>
