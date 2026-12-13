@@ -6,7 +6,7 @@
 
     <!-- ===================== Home screen ===================== -->
     <!-- Greeting at the top of the Home screen. %1$s = user's first name. -->
-    <string name="home_greeting">Hola, %1$s!</string>
+    <string name="home_greeting">¡Hola, %1$s!</string>
     <string name="home_subtitle">¿Listo para tu próxima aventura?</string>
     <string name="home_plan">Planea un viaje</string>
     <string name="home_import">Cargar reserva</string>
