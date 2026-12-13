@@ -8,12 +8,12 @@
     <!-- Greeting at the top of the Home screen. %1$s = user's first name. -->
     <string name="home_greeting">Hola, %1$s!</string>
     <string name="home_subtitle">A punt per a la teva propera aventura?</string>
-    <string name="home_plan">Planifica un viatge</string>
-    <string name="home_import">Carregar reserva</string>
+    <string name="home_plan">Fes un viatge</string>
+    <string name="home_import">Obrir reserva</string>
     <string name="home_count_prefix">Tens</string>
     <string name="home_count_suffix">viatges planificats</string>
     <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
-    <string name="home_tip">Consell: prem <b>Planifica un viatge</b> per a començar un itinerari nou.</string>
+    <string name="home_tip">Consell: prem <b>Fes un viatge</b> per a començar un itinerari nou.</string>
     <string name="home_your_trips">Els teus viatges</string>
     <string name="home_empty">Cap viatge encara.</string>
     <string name="coming_soon">Disponible aviat</string>
