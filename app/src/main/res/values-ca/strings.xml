@@ -19,10 +19,10 @@
     <string name="coming_soon">Disponible aviat</string>
 
     <!-- Trip type, shown on each trip card. -->
+	<string name="trip_word">Viatge</string>
     <string name="trip_type_city">a la ciutat</string>
     <string name="trip_type_beach">a la platja</string>
     <string name="trip_type_mountain">a la muntanya</string>
-    <string name="trip_word">Viatge</string>
 
     <!-- Countdown on each trip card. %d = number of days. -->
     <plurals name="days_left">
@@ -55,7 +55,7 @@
 
     <!-- ===================== Settings screen ===================== -->
     <string name="settings_title">Opcions</string>
-    <string name="settings_backup">Guardar còpia de fotos mitjançant dades mòbils</string>
+    <string name="settings_backup">Guardar còpia de fotos amb dades mòbils</string>
     <string name="settings_units">Unitats de distància</string>
     <string-array name="units">
         <item>Quilòmetres</item>
