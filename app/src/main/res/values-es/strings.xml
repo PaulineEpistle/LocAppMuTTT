@@ -42,7 +42,7 @@
     <string name="trip_book">Reserva</string>
     <string name="trip_booked">Solicitud enviada al hotel.</string>
     <string name="trip_what_to_see">Qué visitar</string>
-    <string name="status_open">Abrir</string>
+    <string name="status_open">Abierto</string>
     <string name="trip_delete">Eliminar viaje</string>
     <string name="trip_empty">Selecciona un viaje en la pestaña Inicio.</string>
 
