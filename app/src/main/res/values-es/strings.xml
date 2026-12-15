@@ -16,9 +16,9 @@
         <item quantity="other">Tienes %d viajes planeados</item>
     </plurals>
     <!-- Banner title, written over the photo. Max. 16 characters. -->
-    <string name="banner_title">OFERTAS DE VERANO</string>
+    <string name="banner_title">PROMOS DE VERANO</string>
     <!-- Banner subtitle, written over the photo. -->
-    <string name="banner_subtitle">Hasta un 30\% de descuento en vuelos</string>
+    <string name="banner_subtitle">Hasta un 30% de descuento en vuelos</string>
     <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
     <string name="home_tip">Consejo: pulsa <b>Planea un viaje</b> para empezar un itinerario nuevo.</string>
     <string name="home_your_trips">Tus viajes</string>
@@ -49,8 +49,8 @@
     <string name="trip_where_to_stay">Dónde alojarse</string>
     <!-- Button next to a hotel: reserve a room there (verb). -->
     <string name="trip_book">Reservar</string>
-    <string name="trip_booked">Request sent to the hotel.</string>
-    <string name="trip_what_to_see">What to see</string>
+    <string name="trip_booked">Solicitud enviada al hotel.</string>
+    <string name="trip_what_to_see">Qué visitar</string>
     <!-- Status of a museum or venue: it is open now (adjective). -->
     <string name="status_open">Abierto</string>
     <!-- Button: show this place on the map. -->
