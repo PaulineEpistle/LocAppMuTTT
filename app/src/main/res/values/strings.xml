@@ -18,7 +18,7 @@
     <!-- Banner title, written over the photo. Max. 16 characters. -->
     <string name="banner_title">SUMMER DEALS</string>
     <!-- Banner subtitle, written over the photo. -->
-    <string name="banner_subtitle">Up to 30\% off flights</string>
+    <string name="banner_subtitle">Up to 30% off flights</string>
     <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
     <string name="home_tip">Tip: tap <b>Plan a trip</b> to start a new itinerary.</string>
     <string name="home_your_trips">Your trips</string>
