@@ -10,19 +10,27 @@
     <string name="home_subtitle">¿Listo para tu próxima aventura?</string>
     <string name="home_plan">Planea un viaje</string>
     <string name="home_import">Cargar reserva</string>
-    <string name="home_count_prefix">Tienes</string>
-    <string name="home_count_suffix">viajes planeados</string>
+    <!-- Number of planned trips on the Home screen. %d = number of trips. -->
+    <plurals name="home_trip_count">
+        <item quantity="one">Tienes %d viaje planeado</item>
+        <item quantity="other">Tienes %d viajes planeados</item>
+    </plurals>
+    <!-- Banner title, written over the photo. Max. 16 characters. -->
+    <string name="banner_title">OFERTAS DE VERANO</string>
+    <!-- Banner subtitle, written over the photo. -->
+    <string name="banner_subtitle">Hasta un 30% de descuento en vuelos</string>
     <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
     <string name="home_tip">Consejo: pulsa <b>Planea un viaje</b> para empezar un itinerario nuevo.</string>
     <string name="home_your_trips">Tus viajes</string>
     <string name="home_empty">Aún no hay viajes.</string>
     <string name="coming_soon">En breve</string>
 
-    <!-- Trip type, shown on each trip card. -->
-	<string name="trip_word">Viaje</string>
-    <string name="trip_type_city">a la ciudad</string>
-    <string name="trip_type_beach">a la playa</string>
-    <string name="trip_type_mountain">a la montaña</string>
+    <!-- Type of trip, shown on each trip card. -->
+    <string name="trip_label_city">Viaje a la ciudad</string>
+    <!-- Type of trip, shown on each trip card. -->
+    <string name="trip_label_beach">Viaje a la playa</string>
+    <!-- Type of trip, shown on each trip card. -->
+    <string name="trip_label_mountain">Viaje a la montaña</string>
 
     <!-- Countdown on each trip card. %d = number of days. -->
     <plurals name="days_left">
@@ -39,10 +47,14 @@
     <string name="trip_baggage">Consulta las normas de equipaje de la aerolínea antes de hacer la maleta.</string>
     <string name="trip_food">Comida y bebida</string>
     <string name="trip_where_to_stay">Dónde alojarse</string>
-    <string name="trip_book">Reserva</string>
-    <string name="trip_booked">Solicitud enviada al hotel.</string>
-    <string name="trip_what_to_see">Qué visitar</string>
+    <!-- Button next to a hotel: reserve a room there (verb). -->
+    <string name="trip_book">Reservar</string>
+    <string name="trip_booked">Request sent to the hotel.</string>
+    <string name="trip_what_to_see">What to see</string>
+    <!-- Status of a museum or venue: it is open now (adjective). -->
     <string name="status_open">Abierto</string>
+    <!-- Button: show this place on the map. -->
+    <string name="action_open_map">Abrir mapa</string>
     <string name="trip_delete">Eliminar viaje</string>
     <string name="trip_empty">Selecciona un viaje en la pestaña Inicio.</string>
 
@@ -63,6 +75,9 @@
     </string-array>
     <string name="settings_language_note">TripNote utiliza el idioma de tu dispositivo.</string>
     <string name="settings_save">Guardar</string>
+    <!-- Short message shown after tapping Save. -->
+    <string name="settings_saved">Ajustes guardados</string>
+    <string name="privacy_policy">Política de privacidad</string>
     <!-- %1$s = version number, for example 1.0 -->
     <string name="settings_version">Versión %1$s</string>
 
