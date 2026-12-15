@@ -73,7 +73,7 @@
         <item>Quilòmetres</item>
         <item>Milles</item>
     </string-array>
-    <string name="settings_language_note">TripNote fa servir l'idioma del teu dispositiu.</string>
+    <string name="settings_language_note">TripNote fa servir l\'idioma del teu dispositiu.</string>
     <string name="settings_save">Guardar</string>
     <!-- Short message shown after tapping Save. -->
     <string name="settings_saved">Opcions guardades</string>
