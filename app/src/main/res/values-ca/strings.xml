@@ -16,9 +16,9 @@
         <item quantity="other">Tens %d viatges planificats</item>
     </plurals>
     <!-- Banner title, written over the photo. Max. 16 characters. -->
-    <string name="banner_title">OFERTES D'ESTIU</string>
+    <string name="banner_title">OFERTES D\'ESTIU</string>
     <!-- Banner subtitle, written over the photo. -->
-    <string name="banner_subtitle">Fins a un 30% de descompte en vols</string>
+    <string name="banner_subtitle">Fins a un 30\% de descompte en vols</string>
     <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
     <string name="home_tip">Tip: tap <b>Fes un viatge</b> per a començar un itinerari nou.</string>
     <string name="home_your_trips">Els teus viatges</string>
