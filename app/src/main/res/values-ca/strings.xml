@@ -1,1 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name. Brand: do not translate. -->
+    <string name="app_name" translatable="false">TripNote</string>
+    <string name="support_email" translatable="false">help@tripnote.example</string>
 
+    <!-- ===================== Home screen ===================== -->
+    <!-- Greeting at the top of the Home screen. %1$s = user's first name. -->
+    <string name="home_greeting">Hola, %1$s!</string>
+    <string name="home_subtitle">A punt per a la teva propera aventura?</string>
+    <string name="home_plan">Fes un viatge</string>
+    <string name="home_import">Obrir reserva</string>
+    <!-- Number of planned trips on the Home screen. %d = number of trips. -->
+    <plurals name="home_trip_count">
+        <item quantity="one">Tens %d viatge planificat</item>
+        <item quantity="other">Tens %d viatges planificats</item>
+    </plurals>
+    <!-- Banner title, written over the photo. Max. 16 characters. -->
+    <string name="banner_title">OFERTES D'ESTIU</string>
+    <!-- Banner subtitle, written over the photo. -->
+    <string name="banner_subtitle">Fins a un 30% de descompte en vols</string>
+    <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
+    <string name="home_tip">Tip: tap <b>Fes un viatge</b> per a començar un itinerari nou.</string>
+    <string name="home_your_trips">Els teus viatges</string>
+    <string name="home_empty">Cap viatge encara.</string>
+    <string name="coming_soon">Disponible aviat</string>
+
+    <!-- Type of trip, shown on each trip card. -->
+    <string name="trip_label_city">Viatge a la ciutat</string>
+    <!-- Type of trip, shown on each trip card. -->
+    <string name="trip_label_beach">Viatge a la platja</string>
+    <!-- Type of trip, shown on each trip card. -->
+    <string name="trip_label_mountain">Viatge a la muntanya</string>
+
+    <!-- Countdown on each trip card. %d = number of days. -->
+    <plurals name="days_left">
+        <item quantity="one">Resta %d dia</item>
+        <item quantity="other">Resten %d dies</item>
+    </plurals>
+
+    <!-- ===================== Trip screen ===================== -->
+    <string name="trip_dates_label">Dates:</string>
+    <string name="trip_budget_label">Pressupost:</string>
+    <!-- %1$s = name of a person, %2$s = destination city. -->
+    <string name="trip_added_by">%1$s ha afegit %2$s a aquest viatge</string>
+    <string name="trip_reminder">No t\'oblidis del passaport!</string>
+    <string name="trip_baggage">Consulta les normes d\'equipatge de l\'aerolínia abans de fer la maleta.</string>
+    <string name="trip_food">Menjar i beguda</string>
+    <string name="trip_where_to_stay">On allotjar-se</string>
+    <!-- Button next to a hotel: reserve a room there (verb). -->
+    <string name="trip_book">Reservar</string>
+    <string name="trip_booked">Sol·licitud enviada a l\'hotel.</string>
+    <string name="trip_what_to_see">Què visitar</string>
+    <!-- Status of a museum or venue: it is open now (adjective). -->
+    <string name="status_open">Obert</string>
+    <!-- Button: show this place on the map. -->
+    <string name="action_open_map">Obrir mapa</string>
+    <string name="trip_delete">Esborrar el viatge</string>
+    <string name="trip_empty">Selecciona un viatge a la pestanya Inici.</string>
+
+    <!-- Confirmation dialog -->
+    <string name="dialog_delete_title">Esborrar el viatge?</string>
+    <!-- %1$s = destination city -->
+    <string name="dialog_delete_message">Això esborrarà %1$s i totes les seves notes.</string>
+    <string name="dialog_delete_confirm">Esborrar</string>
+    <string name="dialog_cancel">Cancel·lar</string>
+
+    <!-- ===================== Settings screen ===================== -->
+    <string name="settings_title">Opcions</string>
+    <string name="settings_backup">Guardar còpia de fotos amb dades mòbils</string>
+    <string name="settings_units">Unitats de distància</string>
+    <string-array name="units">
+        <item>Quilòmetres</item>
+        <item>Milles</item>
+    </string-array>
+    <string name="settings_language_note">TripNote follows your device language.</string>
+    <string name="settings_save">Save</string>
+    <!-- Short message shown after tapping Save. -->
+    <string name="settings_saved">Opcions guardades</string>
+    <string name="privacy_policy">Política de privacitat</string>
+    <!-- %1$s = version number, for example 1.0 -->
+    <string name="settings_version">Versió %1$s</string>
+
+    <!-- ===================== Bottom tabs ===================== -->
+    <!-- Bottom tab label. Max. 10 characters. -->
+    <string name="tab_home">Inici</string>
+    <!-- Bottom tab label. Max. 10 characters. -->
+    <string name="tab_trip">Viatge</string>
+    <!-- Bottom tab label. Max. 10 characters. -->
+    <string name="tab_settings">Opcions</string>
+</resources>
